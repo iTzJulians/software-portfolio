@@ -25,7 +25,7 @@ const titles = {
 const descriptions = {
   home: "Portafolio de Julian Castellanos, desarrollador fullstack en Bogotá. Aplicaciones web y experiencias interactivas con JavaScript, C# y Java.",
   projects:
-    "Proyectos de Julian Castellanos: e-commerce Safety for People, landing page Sailor Food y próximos trabajos.",
+    "Proyectos de Julian Castellanos: e-commerce Safety for People, y landing page Sailor Food.",
   "about-me":
     "Perfil, experiencia y habilidades de Julian Castellanos, desarrollador fullstack con experiencia en web, videojuegos y realidad extendida.",
   contact:
