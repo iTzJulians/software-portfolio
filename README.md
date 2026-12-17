@@ -4,4 +4,4 @@ https://www.figma.com/design/2gTzDjVJ0WsXEwL2S9VdbD/Portfolio?node-id=0-1&t=u30N
 
 # Deploy temporal:
 
-https://itzjulians.github.io/web-portfolio/
+https://itzjulians.github.io/software-portfolio/
